@@ -9,7 +9,7 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/mariosoto28/EventsProyectMS.git# repositorio
+          uri: https://github.com/mariosoto28/EventsProyectMS.git # repositorio
           searchPaths:
             - config-data
           default-label: main
